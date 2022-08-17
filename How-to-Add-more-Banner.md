@@ -6,7 +6,8 @@
 
 ### Add New Images
 1. First Take the banner pictures from Genshin Fanpage, then remove all text from them. You can use Photoshop or any other tools. 
-![image](https://user-images.githubusercontent.com/13815468/185089818-4b0f0c1a-7c1c-41bc-85df-0d7e80714d92.png)
+   ![image](https://user-images.githubusercontent.com/13815468/185113093-09ab7887-bfbc-4742-aa60-e9be5cf082cf.png)
+
 2. Then place the image into a separate folder according to the type of banner on `/static/images/banner/` folder.
 3. Resize the original picture to 200x99 pixel, put it to `/static/images/thumbnail/` folder.
 4. Don't forget to set the filename same as the banner name, put a number at the end, this number shows how many times the banner has been released.
