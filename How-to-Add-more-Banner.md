@@ -1,5 +1,3 @@
-# How to Add more Banner
-
 ## Sometimes I can't update the new banner on-time, so this guide for you who want to update your WishSim App.
 
 > **Note / Rules:**
