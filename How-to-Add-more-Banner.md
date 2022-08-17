@@ -15,7 +15,7 @@
 5. Get the Splash Art, character's face, weapon images from [Hoyo Wiki](https://wiki.hoyolab.com/) or [Genshin Fandom Wiki](https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki) or [Honey Impact](https://genshin.honeyhunterworld.com/). Convert it to webp
 6. Put them to separate folder according to their rarity in `/static/images/characters` and `/static/images/weapons`
 
-## Modify Files
+### Modify Files
 There are 6 files that required to modify `/src/lib/data/character.json`, `/src/lib/data/weapons.json`, `/src/lib/data/banners/events/{version}.json`, `/src/lib/setup/wish-setup.json`, `/src/locale/characters/en-US.json` and `/src/locale/weapons/en-US.json`
 1. First, navigate to `src/data/characters.json`, insert new object to `list` according the character's rarity with format below
    ```json
