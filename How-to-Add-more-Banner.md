@@ -27,12 +27,14 @@ There are 6 files that required to modify `/src/lib/data/character.json`, `/src/
    }
    ```
    `wishBoxPosition` used for placing every splash art when user do multi roll. `wishBoxPosition` has 6 optional properties:
-   1. `h` stands for Height (%), default: 180
-   2. `w` stands for Width (%), default: unset
-   3. `t` stands for Top, mean the picture position from top edge of the button box (%), default: 75
-   4. `b` stands for Bottom, mean the picture position from bottom edge of the button box (%), default: unset
-   5. `l` stands for Left, mean the picture position from top left of the button box (%), default: 50
-   6. `r` stands for Right, mean the picture position from right edge of the button box (%), default: unset
+   | props | stands for | Notes                                                | default value |
+   | :---: | :--------: | :--------------------------------------------------- | :-----------: |
+   | `h`   | Height (%) | Picture Height based on wishbox                      | `180`         |
+   | `w`   | Width (%)  | Picture Width based on wishbox                       | `unset`       |
+   | `t`   | Top (%)    | the picture position from top edge of the wishbox    | `75`          |
+   | `b`   | Bottom (%) | the picture position from bottom edge of the wishbox | `unset`       |
+   | `l`   | Left (%)   | the picture position from top left of the wishbox    | `50`          |
+   | `r`   | Right (&)  | the picture position from right edge of the wishbox  | `unset`       |
 
    example of implementation :
 
@@ -89,12 +91,15 @@ There are 6 files that required to modify `/src/lib/data/character.json`, `/src/
    }
    ```
    `ButtonBoxPosition` has 6 optional properties,
-   1. `h` stands for **Height** (%), default: unset
-   2. `w` stands for **Width** (%), default: unset
-   3. `t` stands for **Top**, mean the picture position from top edge of the button box (%), default: unset
-   4. `b` stands for **Bottom**, mean the picture position from bottom edge of the button box (%), default: unset
-   5. `l` stands for **Left**, mean the picture position from top left of the button box (%), default: 50
-   6. `r` stands for **Right**, mean the picture position from right edge of the button box (%), default: unset
+
+   | props | stands for | Notes                                                   | default value |
+   | :---: | :--------: | :------------------------------------------------------ | :-----------: |
+   | `h`   | Height (%) | Picture Height based on button box                      | `unset`       |
+   | `w`   | Width (%)  | Picture Width based on button box                       | `unset`       |
+   | `t`   | Top (%)    | the picture position from top edge of the button box    | `unset`       |
+   | `b`   | Bottom (%) | the picture position from bottom edge of the button box | `unset`       |
+   | `l`   | Left (%)   | the picture position from top left of the button box    | `50`          |
+   | `r`   | Right (&)  | the picture position from right edge of the button box  | `unset`       |
 
    This is the example of implementation
 
